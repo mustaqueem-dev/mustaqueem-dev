@@ -1,96 +1,130 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=180&section=header&text=Md%20Mustaqueem&fontSize=48&fontColor=ffffff&fontAlignY=42&desc=Infrastructure%20%7C%20Automation%20%7C%20Backend%20Systems&descSize=14&descAlignY=65&descColor=58a6ff" width="100%" />
+# `mustaqueem@devops`
 
-<br/>
+### Md Mustaqueem
 
-```bash
-$ whoami
-Md Mustaqueem — DevOps Engineer
+**DevOps Engineer | Backend Engineering**
 
-$ mission
-Building reliable systems through automation.
+`Linux` · `Docker` · `Kubernetes` · `CI/CD` · `Cloud`
 
-$ interests
-Linux | Kubernetes | CI/CD | Cloud | Backend Engineering
-```
+Building and automating reliable software infrastructure.
 
-<br/>
-
-<a href="https://github.com/mustaqueem-dev">GITHUB</a>
-&nbsp; / &nbsp;
-<a href="mailto:mustaqueem.dev@gmail.com">EMAIL</a>
-&nbsp; / &nbsp;
-<a href="https://www.instagram.com/mustaqueem.deb.01/">INSTAGRAM</a>
+[GitHub](https://github.com/mustaqueem-dev) · [Email](mailto:mustaqueem.dev@gmail.com) · [Instagram](https://www.instagram.com/mustaqueem.deb.01/)
 
 </div>
 
 ---
 
----
+### `01. whoami`
 
-### `$ whoami`
+```console
+$ whoami
+Md Mustaqueem
 
-I'm Md Mustaqueem — a DevOps Engineer interested in how software systems are built, deployed, automated and operated in production.
+$ uname -a
+Linux | DevOps | Backend Engineering
 
-My interests lie at the intersection of infrastructure, automation and backend engineering.
+$ cat about.txt
+Passionate about infrastructure, automation,
+cloud-native technologies and backend systems.
 
-I enjoy understanding systems beyond the surface level — from Linux processes and containers to distributed applications and cloud infrastructure.
-
----
-
-### `$ cat expertise.txt`
-
-| Domain | Technologies |
-|:--|:--|
-| Operating Systems | Linux, Bash |
-| Containers | Docker, Docker Swarm |
-| Orchestration | Kubernetes, Helm |
-| CI/CD & GitOps | Jenkins, GitHub Actions, Argo CD |
-| Observability | Prometheus, Grafana, Loki |
-| Backend | Java, Spring Boot, Node.js |
-| Databases | PostgreSQL, MongoDB, Redis |
-| Cloud | AWS, GCP |
-| Version Control | Git, GitHub, GitLab |
+Interested in building reliable systems
+and understanding how production environments work.
+```
 
 ---
 
-### `$ ls ~/projects`
+### `02. tech-stack`
 
-**01 / Infrastructure & Automation**
+**01 / Infrastructure**
 
-Automating application deployment, infrastructure workflows and operational processes.
+<p>
+<img src="https://skillicons.dev/icons?i=linux,bash,docker,kubernetes,helm" />
+</p>
 
-**02 / Cloud Native**
+**02 / CI/CD & Automation**
 
-Exploring container orchestration, Kubernetes architecture and cloud-native deployments.
+<p>
+<img src="https://skillicons.dev/icons?i=jenkins,githubactions,gitlab,ansible,terraform" />
+</p>
 
-**03 / Backend Systems**
+**03 / Monitoring & Observability**
 
-Building backend applications with Java, Spring Boot, APIs and databases.
+<p>
+<img src="https://skillicons.dev/icons?i=prometheus,grafana" />
+</p>
+
+**04 / Cloud**
+
+<p>
+<img src="https://skillicons.dev/icons?i=aws,gcp" />
+</p>
+
+**05 / Backend & Databases**
+
+<p>
+<img src="https://skillicons.dev/icons?i=java,spring,nodejs,postgres,mongodb,redis" />
+</p>
+
+**06 / Development Tools**
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,gitlab,vscode" />
+</p>
 
 ---
 
-### `$ git status`
+### `03. projects`
 
-Currently exploring:
+```console
+$ ls ~/projects
+```
 
-- Kubernetes administration and production operations
-- GitOps and continuous delivery
-- Infrastructure as Code
-- Monitoring, logging and observability
-- Cloud infrastructure and automation
+**coaching-sync**
+
+Student and payment management platform built with the MERN stack.
+
+**swiftchat**
+
+Messaging platform focused on backend architecture, security and scalable systems.
+
+---
+
+### `04. github-analytics`
+
+<div align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=mustaqueem-dev&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=3fb950" height="160" />
+</div>
+
+<div align="center">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mustaqueem-dev&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" height="140" />
+</div>
+
+---
+
+### `05. connect`
+
+```console
+$ cat ~/.config/contact
+```
+
+| SERVICE | ADDRESS |
+|:---|:---|
+| GitHub | [mustaqueem-dev](https://github.com/mustaqueem-dev) |
+| Email | [Contact me](mailto:mustaqueem.dev@gmail.com) |
+| Instagram | [mustaqueem.deb.01](https://www.instagram.com/mustaqueem.deb.01/) |
 
 ---
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=mustaqueem-dev&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff" height="150" />
+```console
+$ echo "BUILD. AUTOMATE. DEPLOY. OBSERVE."
+```
 
-<br/><br/>
+**Learning by building. Engineering by understanding.**
 
-**BUILD → AUTOMATE → DEPLOY → OBSERVE**
-
-<sub>Learning by building. Engineering by understanding.</sub>
+`Process finished with exit code 0`
 
 </div>
