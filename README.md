@@ -94,12 +94,11 @@ Messaging platform focused on backend architecture, security and scalable system
 ### `04. github-analytics`
 
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=mustaqueem-dev&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=3fb950" height="160" />
+<img src="https://github-readme-stats-fast.vercel.app/api?username=mustaqueem-dev&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=3fb950&card_width=495&hide_title=true" width="410" alt="GitHub Stats" />
+<br />
+<img src="https://github-readme-stats-fast.vercel.app/api/top-langs?username=mustaqueem-dev&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&card_width=495" width="410" alt="Top Languages" />
 </div>
 
-<div align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mustaqueem-dev&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" height="140" />
-</div>
 
 ---
 
